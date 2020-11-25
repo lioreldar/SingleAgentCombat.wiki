@@ -12,7 +12,7 @@ There are two agents you (the blue agent) and the enemy (the red agent).
 The rules of engagement are as follows:
 
 1. Each agent begins a game with a random position.
-2. At each step, the agent may move in one of 8 directions (top-right, right, bottom-right, bottom, stay, top, bottom-left, left, top-left)
+2. At each step, the agent may choose one of 9 possible actions - (8 directions - top-right, right, bottom-right, bottom, top, bottom-left, left, top-left + stay in place)
 3. At each step, the world queries each of the players for their actions, and moves them accordingly.
 4. It then decides that the blue (red) agent won if two conditions are satisfied:
       (a) There is a LOS between blue and red

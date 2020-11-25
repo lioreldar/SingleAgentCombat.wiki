@@ -35,6 +35,10 @@ In order to capture the flag the agent must win at least 150 episodes against th
 The level of the designated enemy player is chosen upon initialization of the decision maker
 with a parameter that is EASY_AGENT, MEDIUM_AGENT, HARD_AGENT
 
+The enemy player is formed by constructing a class of RafaelDecisionMaker with the appropriate parameter.
+For example: 
+red_decision_maker = RafaelDecisionMaker(HARD_AGENT)
+
 
 
 

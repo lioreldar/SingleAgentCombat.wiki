@@ -35,6 +35,8 @@ It is an abstract class with 3 methods that must be implemented:
 
 update_context(): which receives a new state from the world, the integer reward associated with that state, and a boolean variable
 indicating whether this state is a terminal state.
+get_action() - which receives the current state and returns the best course of action for the agent
+and set_initial_state() used to initialize the decision maker with the state at the first round.
 
 
 

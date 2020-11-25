@@ -43,7 +43,7 @@ and set_initial_state() used to initialize the decision maker with the state at 
 class AbsDecisionMaker(metaclass=abc.ABCMeta):
 
 
-    def update_context(self, new_state: State, reward: Tuple[int, int], is_terminal):
+    def update_context(self, new_state: State, reward, is_terminal):
 
         pass
 

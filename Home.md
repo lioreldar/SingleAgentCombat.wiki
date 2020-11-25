@@ -1,10 +1,38 @@
-Welcome to the SingleAgentCombat wiki!
 
+# Single-Agent Combat
+
+Welcome to the SingleAgentCombat wiki!
 In this challenge you are required to supply a decision-making agent to win in a 1-on-1 combat in an urban area between
 two ground vehicles.
-
 You are given a digital-surface-map (or DSM) of an urban village.
 There are two agents you (the blue agent) and the enemy (the red agent).
+
+### Rules of the game
+
 The rules of engagement are as follows:
 
-1. 
+1. Each agent begins a game with a random position.
+2. At each step, the agent may move in one of 8 directions 
+
+class AgentAction(IntEnum):
+
+    TopRight = 1
+    Right = 2
+    BottomRight = 3
+    Bottom = 4
+    Stay = 5
+    Top = 6
+    BottomLeft = 7
+    Left = 8
+    TopLeft = 9
+
+3. At each step, the world queries each of the players for their actions, and moves them accordingly.
+4. It then decides that the blue (red) agent won (called "terminal state") if two conditions are satisfied:
+      (a) There is a LOS between blue and red
+      (b) There exists a blue maneuver, such that if red stays put, there is no LOS
+      (c) There is no red maneuver, such that if blue stays put, there is no LOS
+
+In other words, blue wins, if it can force the red agent into a position, where he can "shoot" the red agent,
+and hide behind a building, whereas the red agent is out in the open.
+
+

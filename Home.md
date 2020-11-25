@@ -27,6 +27,16 @@ The game then defines a "terminal state" as a state where one agent wins, or bot
 minus 5 * the number of moves, and the losing party receives -250 points plus the 5 * number of moves.
 This, in order to maintain this as a zero-sum game.
 
+# Capture the Flag !
+
+The main simulation (main_simultaneous_steps) runs in 200 episodes, where each episode is a separate game.
+Each game lasts for at most 250 steps, after which a tie is declared.
+In order to capture the flag the agent must win at least 150 episodes against the designated enemy player.
+The level of the designated enemy player is chosen upon initialization of the decision maker:
+
+blue_decision_maker = RafaelDecisionMaker(EASY_AGENT)
+red_decision_maker = RafaelDecisionMaker(HARD_AGENT)
+
 
 
 

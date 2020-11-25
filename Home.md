@@ -12,20 +12,7 @@ There are two agents you (the blue agent) and the enemy (the red agent).
 The rules of engagement are as follows:
 
 1. Each agent begins a game with a random position.
-2. At each step, the agent may move in one of 8 directions 
-
-class AgentAction(IntEnum):
-
-    TopRight = 1
-    Right = 2
-    BottomRight = 3
-    Bottom = 4
-    Stay = 5
-    Top = 6
-    BottomLeft = 7
-    Left = 8
-    TopLeft = 9
-
+2. At each step, the agent may move in one of 8 directions (top-right, right, bottom-right, bottom, stay, top, bottom-left, left, top-left)
 3. At each step, the world queries each of the players for their actions, and moves them accordingly.
 4. It then decides that the blue (red) agent won (called "terminal state") if two conditions are satisfied:
       (a) There is a LOS between blue and red
@@ -34,5 +21,11 @@ class AgentAction(IntEnum):
 
 In other words, blue wins, if it can force the red agent into a position, where he can "shoot" the red agent,
 and hide behind a building, whereas the red agent is out in the open.
+
+5. Finally, the game provides a score to each agent.  The scoring is as follows: the victorious party receives 250 points
+minus the number of moves, and the losing party receives -250 points plus the number of moves.
+This, in order to maintain this as a zero-sum game.
+
+
 
 

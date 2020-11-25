@@ -24,7 +24,7 @@ and hide behind a building, whereas the red agent is out in the open.
 The game then defines a "terminal state" as a state where one agent wins, or both agents are at the same position.
 
 5. Finally, the game provides a score to each agent.  The scoring is as follows: the victorious party receives 250 points
-minus the number of moves, and the losing party receives -250 points plus the number of moves.
+minus 5 * the number of moves, and the losing party receives -250 points plus the 5 * number of moves.
 This, in order to maintain this as a zero-sum game.
 
 

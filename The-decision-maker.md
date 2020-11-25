@@ -31,9 +31,15 @@ class AgentAction(IntEnum):
 
 
 The competing teams must supply the environment with a decision maker.
-It is an abstract class
+It is an abstract class with 3 methods that must be implemented:
+
+update_context(): which receives a new state from the world, the integer reward associated with that state, and a boolean variable
+indicating whether this state is a terminal state.
+
+
 
 class AbsDecisionMaker(metaclass=abc.ABCMeta):
+
 
     def update_context(self, new_state: State, reward: Tuple[int, int], is_terminal):
 
@@ -43,6 +49,6 @@ class AbsDecisionMaker(metaclass=abc.ABCMeta):
 
         pass
 
-    def set_state(self, state: State):
+    def set_initial_state(self, state: State):
 
         pass

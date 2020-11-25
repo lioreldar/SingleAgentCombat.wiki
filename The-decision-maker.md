@@ -8,12 +8,12 @@ The code is comprised of 3 main components:
 The decision maker is a module which given a state of a game, decides on the best course of action for its agent.
 The state is just a class representing my position, and the enemy's position:
 
-`class State(object):`
+class State(object):
 
-    `def __init__(self, my_pos: Position, enemy_pos: Position):`
+    def __init__(self, my_pos: Position, enemy_pos: Position):
 
-        `self.my_pos = my_pos`
-        `self.enemy_pos = enemy_pos`
+        self.my_pos = my_pos
+        self.enemy_pos = enemy_pos
 
 The AgentAction is just a class containing all possible moves by the agent:
 

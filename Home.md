@@ -32,10 +32,10 @@ This, in order to maintain this as a zero-sum game.
 The main simulation (main_simultaneous_steps) runs in 200 episodes, where each episode is a separate game.
 Each game lasts for at most 250 steps, after which a tie is declared.
 In order to capture the flag the agent must win at least 150 episodes against the designated enemy player.
-The level of the designated enemy player is chosen upon initialization of the decision maker:
+The level of the designated enemy player is chosen upon initialization of the decision maker
+with a parameter that is EASY_AGENT, MEDIUM_AGENT, HARD_AGENT
 
-blue_decision_maker = RafaelDecisionMaker(EASY_AGENT)
-red_decision_maker = RafaelDecisionMaker(HARD_AGENT)
+
 
 
 

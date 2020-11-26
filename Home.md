@@ -1,4 +1,4 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.cleanpng.com%2Ffree%2Frafael-advanced-defense-systems.html&psig=AOvVaw1Lg0qrpOsOewgxCxquKIqo&ust=1606474779166000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKC5qf2HoO0CFQAAAAAdAAAAABAQ)
+![](https://www.rafael.co.il/wp-content/uploads/2019/12/main.jpg)
 # Single-Agent Combat
 
 Welcome to the SingleAgentCombat wiki!

@@ -1,4 +1,6 @@
-![](https://www.rafael.co.il/wp-content/uploads/2019/12/main.jpg)
+
+![](https://images.globes.co.il/images/NewGlobes/big_image_800/2016/c06_03800.2016829T164042.jpg)
+
 # Single-Agent Combat
 
 Welcome to the SingleAgentCombat wiki!
